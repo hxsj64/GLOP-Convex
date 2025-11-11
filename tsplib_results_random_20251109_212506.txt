@@ -1,0 +1,9 @@
+Initial solution: random_insertion
+Dataset: data/tsp/tsplib49.pkl
+Instances: 49
+Average initial cost: 8.5983
+Average revised cost: 8.1770
+Improvement: 4.90%
+Convex hull consistency: 0.6311
+Total duration: 472.26s
+Timestamp: 20251109_212506

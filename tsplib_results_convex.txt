@@ -1,0 +1,7 @@
+Initial solution: convex_hull
+Dataset: data/tsp/tsplib49.pkl
+Instances: 49
+Average initial cost: 9.1668 +- 1.0447
+Average revised cost: 8.3449 +- 0.8948
+Improvement: 8.97%
+Convex hull consistency: 1.0000 +- 0.0000
